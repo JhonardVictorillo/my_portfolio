@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jhonard C. Victorillo | IT Professional</title>
+  <meta name="description" content="Portfolio of Jhonard C. Victorillo – IT Professional, Encoder, IT Technical Support, and Programmer based in the Philippines.">
+  <!-- Tailwind CSS + Inter font -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js"></script>
+  
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky top-0 z-50 backdrop-blur-lg bg-[#0B1120]/90 border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+      <a href="#home" class="text-2xl font-bold tracking-tight flex items-center gap-1">
+        <span class="text-[#38BDF8]">J</span><span class="text-[#6366F1]">V</span>
+      </a>
+      <div class="hidden lg:flex items-center space-x-7 text-sm font-medium text-[#94A3B8]">
+        <a href="#home" class="nav-link text-[#F8FAFC] hover:text-[#38BDF8] transition">Home</a>
+        <a href="#about" class="nav-link hover:text-[#38BDF8] transition">About</a>
+        <a href="#skills" class="nav-link hover:text-[#38BDF8] transition">Skills</a>
+        <a href="#experience" class="nav-link hover:text-[#38BDF8] transition">Experience</a>
+        <a href="#projects" class="nav-link hover:text-[#38BDF8] transition">Projects</a>
+        <a href="#education" class="nav-link hover:text-[#38BDF8] transition">Education</a>
+        <a href="#awards" class="nav-link hover:text-[#38BDF8] transition">Awards</a>
+        <a href="#certifications" class="nav-link hover:text-[#38BDF8] transition">Certifications</a>
+        <a href="#contact" class="nav-link hover:text-[#38BDF8] transition">Contact</a>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="files/RESUME.pdf" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center gap-2 bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white text-sm font-semibold px-5 py-2 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-105">
+          <i class="fas fa-download text-xs"></i> Resume
+        </a>
+        <button id="mobileMenuBtn" class="lg:hidden text-2xl text-[#F8FAFC] focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden flex-col items-start px-6 pb-6 space-y-3 text-sm font-medium text-[#94A3B8] bg-[#0B1120]/95 backdrop-blur-sm border-b border-white/10">
+      <a href="#home" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Home</a>
+      <a href="#about" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">About</a>
+      <a href="#skills" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Skills</a>
+      <a href="#experience" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Experience</a>
+      <a href="#projects" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Projects</a>
+      <a href="#education" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Education</a>
+      <a href="#awards" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Awards</a>
+      <a href="#certifications" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Certifications</a>
+      <a href="#contact" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Contact</a>
+      <a href="#" class="mt-2 bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white text-sm font-semibold px-5 py-2 rounded-full shadow-lg w-full text-center">Download Resume</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-bg-glow relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 py-20 md:py-28 flex flex-col-reverse md:flex-row items-center gap-12">
+      <div class="flex-1 text-center md:text-left">
+        <div class="inline-flex items-center gap-2 bg-[#172033] border border-[#38BDF8]/30 rounded-full px-4 py-1.5 text-sm mb-6">
+          <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+          <span class="text-[#94A3B8]">Open to Opportunities</span>
+        </div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+          Hello, I'm <br>
+          <span class="bg-gradient-to-r from-[#38BDF8] to-[#6366F1] bg-clip-text text-transparent">Jhonard C. Victorillo</span>
+        </h1>
+        <p class="text-lg md:text-xl text-[#94A3B8] mt-4 font-light max-w-2xl">
+          IT Professional | Encoder | IT Technical Support | Programmer
+        </p>
+        <p class="text-[#94A3B8] mt-4 max-w-xl text-base leading-relaxed">
+          "Combining technical support, data management, and programming skills to deliver practical technology solutions."
+        </p>
+        <div class="flex flex-wrap gap-4 mt-8 justify-center md:justify-start">
+          <a href="#projects" class="bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white font-semibold px-7 py-3 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-105">
+            View My Projects
+          </a>
+          <a href="files/RESUME.pdf" target="_blank" rel="noopener noreferrer" class="border border-[#38BDF8] text-[#38BDF8] font-semibold px-7 py-3 rounded-full hover:bg-[#38BDF8]/10 transition-all flex items-center gap-2">
+            <i class="fas fa-download"></i> Download My Resume
+          </a>
+        </div>
+        <div class="flex gap-5 mt-8 justify-center md:justify-start text-xl text-[#94A3B8]">
+          <a href="https://github.com/JhonardVictorillo" aria-label="GitHub" class="hover:text-[#38BDF8] transition"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/jhonard-victorillo-23207940b/" aria-label="LinkedIn" class="hover:text-[#38BDF8] transition"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.facebook.com/jhonard.victorillo" aria-label="Facebook" class="hover:text-[#38BDF8] transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="mailto:victorillojhinard@gmail.com" aria-label="Email" class="hover:text-[#38BDF8] transition"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="flex-1 flex justify-center relative">
+        <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full bg-gradient-to-br from-[#38BDF8]/20 to-[#6366F1]/20 flex items-center justify-center border-2 border-[#38BDF8]/40 glow-accent">
+         <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden bg-[#172033]">
+            <img
+                src="images/profile.jpg"
+                alt="Jhonard C. Victorillo"
+                class="w-full h-full object-cover object-top"
+            >
+            </div>
+        </div>
+        <div class="absolute -top-4 -right-4 w-8 h-8 rounded-full bg-[#6366F1]/30 blur-sm"></div>
+        <div class="absolute -bottom-6 -left-6 w-12 h-12 rounded-full bg-[#38BDF8]/20 blur-md"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">About Me</span>
+    </div>
+    <div class="flex flex-col lg:flex-row gap-12">
+      <div class="lg:w-2/3 space-y-5 text-[#94A3B8] leading-relaxed">
+        <p>I am an IT professional with a background in Information Technology and practical experience in data encoding and IT technical support.</p>
+        <p>I have experience handling data, maintaining accurate records, troubleshooting computer-related issues, and assisting with technical concerns.</p>
+        <p>During my college journey, I also gained programming experience as part of our capstone project, MinglaGawa, where I contributed to developing a web-based platform using Laravel, PHP, and MySQL.</p>
+        <p>I enjoy exploring new technologies, solving technical problems, and developing systems that provide practical solutions to real-world needs.</p>
+        <p>My goal is to continuously improve my technical knowledge and contribute my skills to an organization where I can grow professionally.</p>
+      </div>
+      <div class="lg:w-1/3 grid gap-4">
+        <div class="card-bg p-5 rounded-xl flex items-start gap-3">
+          <i class="fas fa-file-alt text-[#38BDF8] text-xl mt-1"></i>
+          <div><h3 class="font-semibold text-[#F8FAFC]">Data Encoding & Information Management</h3></div>
+        </div>
+        <div class="card-bg p-5 rounded-xl flex items-start gap-3">
+          <i class="fas fa-headset text-[#38BDF8] text-xl mt-1"></i>
+          <div><h3 class="font-semibold text-[#F8FAFC]">IT Technical Support & Troubleshooting</h3></div>
+        </div>
+        <div class="card-bg p-5 rounded-xl flex items-start gap-3">
+          <i class="fas fa-code text-[#38BDF8] text-xl mt-1"></i>
+          <div><h3 class="font-semibold text-[#F8FAFC]">Web Development & Programming</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Technical Skills</span>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-bg p-6 rounded-xl">
+        <h3 class="text-lg font-semibold mb-4 flex items-center gap-2"><i class="fas fa-code text-[#38BDF8]"></i> Programming & Web</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">PHP</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Laravel</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">HTML5</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">CSS3</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">JavaScript</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Bootstrap 5</span>
+        </div>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <h3 class="text-lg font-semibold mb-4 flex items-center gap-2"><i class="fas fa-database text-[#38BDF8]"></i> Database Management</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">MySQL</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">SQL</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Database Design</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Data Management</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">DB Admin Fundamentals</span>
+        </div>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <h3 class="text-lg font-semibold mb-4 flex items-center gap-2"><i class="fas fa-headset text-[#38BDF8]"></i> IT Support</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Troubleshooting</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Hardware/Software Support</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Network Troubleshooting</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Technical Support</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">System Maintenance</span>
+        </div>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <h3 class="text-lg font-semibold mb-4 flex items-center gap-2"><i class="fas fa-file-excel text-[#38BDF8]"></i> Data Management</h3>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Data Entry</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Data Encoding</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Data Validation</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Data Organization</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Microsoft Excel</span>
+          <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">MS Office</span>
+        </div>
+      </div>
+    </div>
+    <div class="mt-6 card-bg p-6 rounded-xl">
+      <h3 class="text-lg font-semibold mb-4 flex items-center gap-2"><i class="fas fa-laptop-code text-[#38BDF8]"></i> Tools & Technologies</h3>
+      <div class="flex flex-wrap gap-2 text-sm">
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Git & GitHub</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Visual Studio Code</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">XAMPP</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">phpMyAdmin</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">TablePlus</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">Canva</span>
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">firebase</span> 
+        <span class="bg-[#0B1120] px-3 py-1 rounded-full border border-[#38BDF8]/20">MS office</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience -->
+  <section id="experience" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Work Experience</span>
+    </div>
+    <div class="space-y-8 relative border-l-2 border-[#38BDF8]/30 pl-6 ml-4 md:ml-8">
+      <!-- Encoder -->
+      <div class="timeline-item relative">
+        <div class="absolute -left-[31px] top-2 w-4 h-4 rounded-full bg-[#38BDF8] border-4 border-[#0B1120]"></div>
+        <div class="card-bg p-6 rounded-xl">
+          <h3 class="text-xl font-semibold">Encoder</h3>
+          <p class="text-sm text-[#38BDF8] mb-2">Cebuana's Encoding Services <span class="text-[#94A3B8]">| [Dates Placeholder]</span></p>
+          <ul class="list-disc list-inside text-[#94A3B8] space-y-1 text-sm">
+            <li>Performed accurate data entry and encoding tasks.</li>
+            <li>Processed and maintained records and information.</li>
+            <li>Ensured accuracy and completeness of encoded data.</li>
+            <li>Followed established encoding procedures and requirements.</li>
+            <li>Maintained productivity and attention to detail when handling data.</li>
+          </ul>
+        </div>
+      </div>
+      <!-- IT Technical Support (OJT) -->
+      <div class="timeline-item relative">
+        <div class="absolute -left-[31px] top-2 w-4 h-4 rounded-full bg-[#38BDF8] border-4 border-[#0B1120]"></div>
+        <div class="card-bg p-6 rounded-xl">
+          <h3 class="text-xl font-semibold">IT Technical Support</h3>
+          <p class="text-sm text-[#38BDF8] mb-2">Toyota Talisay Cebu – Information Technology <span class="text-[#94A3B8]">| On-the-Job Training (OJT) | 1 Month</span></p>
+          <ul class="list-disc list-inside text-[#94A3B8] space-y-1 text-sm">
+            <li>Assisted with computer hardware and software troubleshooting.</li>
+            <li>Performed PC internet connectivity troubleshooting.</li>
+            <li>Assisted with Viber-related technical concerns.</li>
+            <li>Edited company posters and materials using Canva.</li>
+            <li>Provided general technical assistance to the IT department.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Featured Projects</span>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- MinglaGawa -->
+      <div class="card-bg rounded-xl overflow-hidden flex flex-col">
+        <div class="h-48 bg-white border-b border-[#38BDF8]/10">
+            <img
+                src="images/minglagawa.png"
+                alt="MinglaGawa freelance services homepage"
+                class="w-full h-full object-contain"
+            >
+            </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-semibold text-[#38BDF8] uppercase tracking-wider">Capstone Project | Web Application</span>
+          <h3 class="text-xl font-bold mt-2">MinglaGawa</h3>
+          <p class="text-sm text-[#38BDF8] mt-1">My Role: Programmer / Developer</p>
+          <p class="text-[#94A3B8] text-sm mt-2">Local freelancing platform connecting customers with service providers in Minglanilla. Features user roles, appointments, ratings, and Google Maps integration.</p>
+          <div class="flex flex-wrap gap-2 mt-4 text-xs">
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Laravel 11</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">PHP 8.2</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">MySQL</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Bootstrap 5.3</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">JavaScript</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+           
+            <a href="#" class="text-sm font-medium text-[#94A3B8] hover:text-[#38BDF8] flex items-center gap-1"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+      <!-- BillSplit Pro -->
+      <div class="card-bg rounded-xl overflow-hidden flex flex-col">
+       <div class="h-48 bg-white border-b border-[#38BDF8]/10">
+            <img
+                src="images/billsplitpro.jpeg"
+                alt="BillSplit Pro application"
+                class="w-full h-full object-contain"
+            >
+            </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-semibold text-[#FACC15] uppercase tracking-wider">Web Application | In Development</span>
+          <h3 class="text-xl font-bold mt-2">BillSplit Pro</h3>
+          <p class="text-[#94A3B8] text-sm mt-2">Web-based application designed to help users organize and manage shared expenses.</p>
+          <div class="flex flex-wrap gap-2 mt-4 text-xs">
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Laravel</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">PHP</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">MySQL</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Blade</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Bootstrap</span>
+          </div>
+          <div class="mt-6 flex gap-3">
+           
+            <a href="#" class="text-sm font-medium text-[#94A3B8] hover:text-[#38BDF8] flex items-center gap-1"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+      <!-- food recipe app -->
+      <div class="card-bg rounded-xl overflow-hidden flex flex-col">
+        <div class="h-48 bg-white border-b border-[#38BDF8]/10">
+            <img
+                src="images/foodrecipeAPP.jpeg"
+                alt="Food Recipe App application"
+                class="w-full h-full object-contain"
+            >
+            </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-semibold text-[#38BDF8] uppercase tracking-wider">Mobile Application | In Development</span>
+          <h3 class="text-xl font-bold mt-2">Food Recipe App</h3>
+         <p class="text-[#94A3B8] text-sm mt-2">A mobile application for browsing recipes and finding cooking inspiration.</p>
+          <div class="flex flex-wrap gap-2 mt-4 text-xs">
+            <span class="bg-[#0B1120] px-2 py-1 rounded">React native</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">Firebase</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">HTML</span>
+            <span class="bg-[#0B1120] px-2 py-1 rounded">CSS</span>
+           
+          </div>
+          <div class="mt-6 flex gap-3">
+           
+            <a href="#" class="text-sm font-medium text-[#94A3B8] hover:text-[#38BDF8] flex items-center gap-1"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Education</span>
+    </div>
+    <div class="max-w-3xl mx-auto card-bg p-8 rounded-xl">
+      <div class="flex items-start gap-5">
+        <i class="fas fa-graduation-cap text-3xl text-[#38BDF8]"></i>
+        <div>
+          <h3 class="text-2xl font-bold">St. Cecilia's College Cebu, Inc.</h3>
+          <p class="text-[#38BDF8] font-medium mt-1">Bachelor of Science in Information Technology (BSIT)</p>
+          <p class="text-[#94A3B8] text-sm mt-2">Graduate <span class="opacity-70">| 2026</span></p>
+          <div class="flex flex-wrap gap-2 mt-4 text-xs">
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">Programming</span>
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">Database Management</span>
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">Web Development</span>
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">System Development</span>
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">Computer Troubleshooting</span>
+            <span class="bg-[#0B1120] px-3 py-1 rounded-full">Networking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards and Recognition -->
+  <section id="awards" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Awards & Recognition</span>
+    </div>
+    <div class="max-w-md mx-auto card-bg p-8 rounded-xl text-center">
+      <i class="fas fa-desktop text-4xl text-[#38BDF8] mb-4"></i>
+      <h3 class="text-xl font-semibold">Computer Savvy Award</h3>
+      <p class="text-[#94A3B8] text-sm mt-2">Recognized for computer-related knowledge, technical skills, and familiarity with computer applications and technologies.</p>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Certifications</span>
+    </div>
+    <div class="max-w-md mx-auto card-bg p-8 rounded-xl text-center">
+      <i class="fas fa-certificate text-4xl text-[#38BDF8] mb-4"></i>
+      <h3 class="text-xl font-semibold">Computer Systems Servicing</h3>
+      <p class="text-[#94A3B8] text-sm mt-2">National Certificate II (NC II)</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Services & Capabilities</span>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card-bg p-6 rounded-xl">
+        <i class="fas fa-tools text-2xl text-[#38BDF8] mb-3"></i>
+        <h3 class="font-semibold text-lg">IT Technical Support</h3>
+        <ul class="text-[#94A3B8] text-sm mt-2 space-y-1 list-disc list-inside">
+          <li>Computer troubleshooting</li>
+          <li>Hardware/software assistance</li>
+          <li>Basic network troubleshooting</li>
+          <li>Technical issue resolution</li>
+        </ul>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <i class="fas fa-file-alt text-2xl text-[#38BDF8] mb-3"></i>
+        <h3 class="font-semibold text-lg">Data Entry & Encoding</h3>
+        <ul class="text-[#94A3B8] text-sm mt-2 space-y-1 list-disc list-inside">
+          <li>Accurate data encoding</li>
+          <li>Data organization</li>
+          <li>Information management</li>
+          <li>Microsoft Excel & spreadsheets</li>
+        </ul>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <i class="fas fa-database text-2xl text-[#38BDF8] mb-3"></i>
+        <h3 class="font-semibold text-lg">Database Management</h3>
+        <ul class="text-[#94A3B8] text-sm mt-2 space-y-1 list-disc list-inside">
+          <li>SQL queries</li>
+          <li>MySQL database management</li>
+          <li>Database organization</li>
+          <li>Basic database maintenance</li>
+        </ul>
+      </div>
+      <div class="card-bg p-6 rounded-xl">
+        <i class="fas fa-code text-2xl text-[#38BDF8] mb-3"></i>
+        <h3 class="font-semibold text-lg">Web Development</h3>
+        <ul class="text-[#94A3B8] text-sm mt-2 space-y-1 list-disc list-inside">
+          <li>Basic website development</li>
+          <li>PHP & Laravel development</li>
+          <li>Responsive website design</li>
+          <li>Database integration</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="section-title">Let's Work Together</span>
+    </div>
+    <div class="flex flex-col lg:flex-row gap-12">
+      <div class="lg:w-1/2 space-y-6">
+        <p class="text-[#94A3B8] leading-relaxed">I'm always interested in new opportunities, professional growth, and collaborating on projects. Feel free to contact me for job opportunities, freelance projects, or professional inquiries.</p>
+        <div class="space-y-4">
+         <div class="flex items-center gap-4 text-[#94A3B8]">
+            <i class="fas fa-envelope text-[#38BDF8] text-xl w-6"></i>
+            <a href="mailto:victorillojhinard@gmail.com" class="hover:text-[#38BDF8] transition">
+                victorillojhinard@gmail.com
+            </a>
+            </div>
+
+        <div class="flex items-center gap-4 text-[#94A3B8]">
+        <i class="fab fa-github text-[#38BDF8] text-xl w-6"></i>
+        <a href="https://github.com/JhonardVictorillo" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8] transition">
+            github.com/JhonardVictorillo
+        </a>
+        </div>
+
+        <div class="flex items-center gap-4 text-[#94A3B8]">
+        <i class="fab fa-linkedin-in text-[#38BDF8] text-xl w-6"></i>
+        <a href="https://www.linkedin.com/in/jhonard-victorillo-23207940b/" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8] transition">
+            Jhonard Victorillo
+        </a>
+        </div>
+
+        <div class="flex items-center gap-4 text-[#94A3B8]">
+        <i class="fab fa-facebook-f text-[#38BDF8] text-xl w-6"></i>
+        <a href="https://www.facebook.com/jjonard.victorillo" target="_blank" rel="noopener noreferrer" class="hover:text-[#38BDF8] transition">
+            Jhonard Victorillo
+        </a>
+        </div>
+          <div class="flex items-center gap-4 text-[#94A3B8]">
+            <i class="fas fa-map-marker-alt text-[#38BDF8] text-xl w-6"></i>
+            <span>Philippines</span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:w-1/2">
+        <form id="contactForm" class="card-bg p-6 rounded-xl space-y-5" novalidate>
+          <div>
+            <label for="name" class="block text-sm font-medium text-[#94A3B8] mb-1">Full Name</label>
+            <input type="text" id="name" name="name" required class="w-full bg-[#0B1120] border border-[#38BDF8]/30 rounded-lg px-4 py-2.5 text-[#F8FAFC] focus:outline-none focus:border-[#38BDF8]" placeholder="Your name">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-medium text-[#94A3B8] mb-1">Email Address</label>
+            <input type="email" id="email" name="email" required class="w-full bg-[#0B1120] border border-[#38BDF8]/30 rounded-lg px-4 py-2.5 text-[#F8FAFC] focus:outline-none focus:border-[#38BDF8]" placeholder="you@example.com">
+          </div>
+          <div>
+            <label for="subject" class="block text-sm font-medium text-[#94A3B8] mb-1">Subject</label>
+            <input type="text" id="subject" name="subject" required class="w-full bg-[#0B1120] border border-[#38BDF8]/30 rounded-lg px-4 py-2.5 text-[#F8FAFC] focus:outline-none focus:border-[#38BDF8]" placeholder="Inquiry">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-medium text-[#94A3B8] mb-1">Message</label>
+            <textarea id="message" name="message" rows="4" required class="w-full bg-[#0B1120] border border-[#38BDF8]/30 rounded-lg px-4 py-2.5 text-[#F8FAFC] focus:outline-none focus:border-[#38BDF8]" placeholder="Your message..."></textarea>
+          </div>
+          <button type="submit" class="w-full bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white font-semibold py-3 rounded-lg hover:shadow-lg transition-all">Send Message</button>
+          <p class="text-xs text-[#94A3B8] text-center italic">This form requires backend integration to send emails.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/5 bg-[#111827] py-12 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-center md:text-left">
+        <span class="text-2xl font-bold"><span class="text-[#38BDF8]">J</span><span class="text-[#6366F1]">V</span></span>
+        <p class="text-[#94A3B8] text-sm mt-1">Jhonard C. Victorillo</p>
+        <p class="text-[#94A3B8] text-xs max-w-xs mt-1">IT Professional | Encoder | IT Technical Support | Programmer</p>
+      </div>
+      <div class="flex flex-wrap gap-5 text-sm text-[#94A3B8] justify-center">
+        <a href="#home" class="hover:text-[#38BDF8]">Home</a>
+        <a href="#about" class="hover:text-[#38BDF8]">About</a>
+        <a href="#projects" class="hover:text-[#38BDF8]">Projects</a>
+        <a href="#contact" class="hover:text-[#38BDF8]">Contact</a>
+      </div>
+      <div class="flex gap-4 text-xl text-[#94A3B8]">
+        <a href="#" aria-label="GitHub" class="hover:text-[#38BDF8]"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn" class="hover:text-[#38BDF8]"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Facebook" class="hover:text-[#38BDF8]"><i class="fab fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div class="text-center text-xs text-[#94A3B8] mt-8">
+      © 2026 Jhonard C. Victorillo. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="fixed bottom-6 right-6 bg-[#38BDF8] text-[#0B1120] w-11 h-11 rounded-full shadow-lg flex items-center justify-center text-lg opacity-0 pointer-events-none transition-all duration-300 hover:bg-[#6366F1] hover:text-white">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+ 
+</body>
+</html>
