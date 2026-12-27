@@ -2,9 +2,18 @@
     // Mobile menu
     const mobileMenuBtn = document.getElementById('mobileMenuBtn');
     const mobileMenu = document.getElementById('mobileMenu');
-    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('mobile-nav-open'));
+    function setMobileMenuOpen(isOpen) {
+      mobileMenu.classList.toggle('mobile-nav-open', isOpen);
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+      mobileMenuBtn.querySelector('i').classList.toggle('fa-bars', !isOpen);
+      mobileMenuBtn.querySelector('i').classList.toggle('fa-xmark', isOpen);
+    }
+    mobileMenuBtn.addEventListener('click', () => {
+      setMobileMenuOpen(!mobileMenu.classList.contains('mobile-nav-open'));
+    });
     document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.remove('mobile-nav-open'));
+      link.addEventListener('click', () => setMobileMenuOpen(false));
     });
 
     // Active nav on scroll

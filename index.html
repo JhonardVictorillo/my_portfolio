@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="style.css">
-  <script src="scripts.js"></script>
+  <script src="scripts.js" defer></script>
   
 </head>
 <body class="antialiased overflow-x-hidden">
@@ -36,23 +36,23 @@
         <a href="files/RESUME.pdf" target="_blank" rel="noopener noreferrer" class="hidden lg:inline-flex items-center gap-2 bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white text-sm font-semibold px-5 py-2 rounded-full shadow-lg hover:shadow-xl transition-all hover:scale-105">
           <i class="fas fa-download text-xs"></i> Resume
         </a>
-        <button id="mobileMenuBtn" class="lg:hidden text-2xl text-[#F8FAFC] focus:outline-none">
-          <i class="fas fa-bars"></i>
+        <button id="mobileMenuBtn" class="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-xl text-xl text-[#F8FAFC] transition-colors hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]" aria-label="Open navigation menu" aria-controls="mobileMenu" aria-expanded="false">
+          <i class="fas fa-bars" aria-hidden="true"></i>
         </button>
       </div>
     </div>
     <!-- Mobile Menu -->
-    <div id="mobileMenu" class="hidden lg:hidden flex-col items-start px-6 pb-6 space-y-3 text-sm font-medium text-[#94A3B8] bg-[#0B1120]/95 backdrop-blur-sm border-b border-white/10">
-      <a href="#home" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Home</a>
-      <a href="#about" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">About</a>
-      <a href="#skills" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Skills</a>
-      <a href="#experience" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Experience</a>
-      <a href="#projects" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Projects</a>
-      <a href="#education" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Education</a>
-      <a href="#awards" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Awards</a>
-      <a href="#certifications" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Certifications</a>
-      <a href="#contact" class="mobile-nav-link hover:text-[#38BDF8] w-full py-1">Contact</a>
-      <a href="#" class="mt-2 bg-gradient-to-r from-[#38BDF8] to-[#6366F1] text-white text-sm font-semibold px-5 py-2 rounded-full shadow-lg w-full text-center">Download Resume</a>
+    <div id="mobileMenu" class="hidden lg:hidden mobile-menu-panel text-sm font-medium text-[#94A3B8]">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#education" class="mobile-nav-link">Education</a>
+      <a href="#awards" class="mobile-nav-link">Awards</a>
+      <a href="#certifications" class="mobile-nav-link">Certifications</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+      <a href="#" class="mobile-menu-resume"><i class="fas fa-download mr-2" aria-hidden="true"></i>Download Resume</a>
     </div>
   </nav>
 
